@@ -4,7 +4,7 @@ This is the **paper repository** for *"Orchestrator Engine OSM V6: A Determinist
 State Machine Architecture for Enterprise LLM Intent Routing"*.
 
 - **arXiv preprint**: [arXiv:XXXX.XXXXX](https://arxiv.org/abs/XXXX.XXXXX) *(added on submission)*
-- **Zenodo archive / DOI**: [10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX) *(minted on first GitHub Release)*
+- **Zenodo archive / DOI**: [10.5281/zenodo.21961758](https://doi.org/10.5281/zenodo.21961758)
 - **Code representation**: the [OSMv6 Orchestrator Engine](https://github.com/agentic-framework-skills/OSMv6)
   in the [agentic-framework-skills](https://github.com/agentic-framework-skills) org.
 
@@ -54,7 +54,7 @@ Citation metadata lives in [`CITATION.cff`](CITATION.cff).
   author    = {Machuca, Jean},
   title     = {Orchestrator Engine {OSM} {V6}: A Deterministic, Self-Healing State Machine Architecture for Enterprise {LLM} Intent Routing},
   year      = {2026},
-  doi       = {10.5281/zenodo.XXXXXXX}
+  doi       = {10.5281/zenodo.21961758}
 }
 ```
 
