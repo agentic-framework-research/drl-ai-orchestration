@@ -33,8 +33,8 @@ drl-ai-orchestration/
 ├── paper/                 # arXiv-ready LaTeX source
 │   ├── main.tex           # main document
 │   ├── references.bib     # BibTeX bibliography source
-│   └── figures/           # figures
-├── paper.pdf              # compiled PDF (built by CI)
+│   ├── figures/           # figures
+│   └── main.pdf           # compiled PDF (built by CI; attached to releases)
 ├── CITATION.cff           # citation metadata (ORCID, DOI, related code)
 ├── LICENSE                # MIT (source code, LaTeX, figures, CI)
 ├── LICENSE_PAPER          # CC-BY-4.0 (paper text/content)
